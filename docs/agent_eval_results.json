@@ -1,0 +1,36 @@
+{
+  "evaluation_date": "2026-05-20",
+  "description": "Agent RAG 评测（SearchGraph单轮Agent，关闭网络搜索）",
+  "sample_size": 20,
+  "generation_llm": "mimo-v2.5",
+  "eval_llm": "mimo-v2.5-pro",
+  "retrieval_config": {
+    "intent_based": true,
+    "fields_by_intent": {
+      "diagnosis": ["summary_dense", "text_sparse"],
+      "drug_inquiry": ["text_sparse", "summary_dense"],
+      "knowledge": ["summary_dense", "text_dense", "text_sparse"]
+    },
+    "fusion": "weighted, 权重由意图决定",
+    "limit_by_intent": {
+      "diagnosis": 10,
+      "drug_inquiry": 5,
+      "knowledge": 10
+    },
+    "rerank": false,
+    "network_search": false,
+    "fact_verification": true,
+    "max_retry": 2
+  },
+  "intent_distribution": {
+    "knowledge": 12,
+    "diagnosis": 4,
+    "drug_inquiry": 4
+  },
+  "metrics": {
+    "answer_relevancy": 0.6703,
+    "faithfulness": 0.8319,
+    "context_recall": 0.8010,
+    "context_precision": 0.8389
+  }
+}

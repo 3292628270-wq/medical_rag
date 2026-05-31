@@ -1,0 +1,45 @@
+**/raw_data/
+*.bin
+
+# 忽略 foo/ 目录下所有直接子项
+/Milvus/*
+# 但不要忽略 a 和 b
+!/Milvus/examples.py
+!/Milvus/standalone_embed.sh
+
+# Python
+.DS_Store
+**/*.egg-info/
+**/__pycache__/
+**/.pytest_cache/
+**/*.pyc
+**/*.pb
+log
+vocab.pkl.gz
+
+# web
+# dependencies
+node_modules/
+
+# build output
+dist/
+build/
+out/
+.next/
+.nuxt/
+.storybook-out/
+
+# 数据文件（大文件不提交）
+data/qa_50000.jsonl
+data/eval/new_qa_200.jsonl
+data/textbook_chunks.jsonl
+data/chunk_entities.db
+data/cmeie_kg.db
+data/CMeIE/
+data/eval/.cache/
+milvus_local.db
+*.db
+
+# 环境和日志
+*.log
+.env

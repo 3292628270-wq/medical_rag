@@ -1,0 +1,12 @@
+{
+  "mode": "agent",
+  "timestamp": "2026-05-30T21:30:40.230560",
+  "elapsed": 408.5638918876648,
+  "metrics": {
+    "answer_relevancy": 0.6415559657335448,
+    "faithfulness": 0.6611894812417258
+  },
+  "eval_dataset": "data/eval/medical_eval_20.jsonl",
+  "generation_llm": "mimo-v2.5",
+  "eval_llm": "mimo-v2.5"
+}

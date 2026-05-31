@@ -1,0 +1,8 @@
+{
+  "mode": "agent",
+  "elapsed": 395.100355386734,
+  "metrics": {
+    "answer_relevancy": 0.6411443572194696,
+    "faithfulness": 0.6403059523036302
+  }
+}

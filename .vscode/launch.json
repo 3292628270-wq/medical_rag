@@ -1,0 +1,74 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Python 调试程序: 当前文件",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${file}",
+            "console": "integratedTerminal",
+            "cwd": "${fileDirname}"
+        },
+        {
+            "name": "01_build_vocab",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/scripts/01_build_vocab.py",
+            "console": "integratedTerminal",
+        },
+        {
+            "name": "写入数据",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/scripts/02_ingest_data.py",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "混合检索",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/scripts/03_search_data.py",
+            "console": "integratedTerminal"
+        },
+        {
+            "name": "基础RAG",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/scripts/04_basic_rag.py",
+            "console": "integratedTerminal",
+            "justMyCode": false
+        },
+        {
+            "name": "基础RAG评测",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/scripts/05_eval_rag.py",
+            "console": "integratedTerminal",
+            "justMyCode": false
+        },
+        {
+            "name": "多轮对话RAG",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/scripts/06_muti_dialogue_rag.py",
+            "console": "integratedTerminal",
+            "justMyCode": false
+        },
+        {
+            "name": "单轮检索Agent",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/scripts/07_single_dialogue_agent.py",
+            "console": "integratedTerminal",
+            "justMyCode": false
+        },
+        {
+            "name": "Medical-Agent",
+            "type": "debugpy",
+            "request": "launch",
+            "program": "${workspaceFolder}/scripts/08_medical_agent.py",
+            "console": "integratedTerminal",
+            "justMyCode": false
+        },
+    ]
+}

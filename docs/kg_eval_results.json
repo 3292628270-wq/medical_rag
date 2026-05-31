@@ -1,0 +1,25 @@
+{
+  "sample_size": 20,
+  "generation_llm": "mimo-v2.5",
+  "eval_llm": "mimo-v2.5",
+  "without_kg": {
+    "answer_relevancy": 0.6479579953101976,
+    "faithfulness": 0.5964979317345047
+  },
+  "with_kg": {
+    "answer_relevancy": 0.6458491408393149,
+    "faithfulness": 0.604555193243941
+  },
+  "comparison": {
+    "answer_relevancy": {
+      "without_kg": 0.6479579953101976,
+      "with_kg": 0.6458491408393149,
+      "diff": -0.002108854470882715
+    },
+    "faithfulness": {
+      "without_kg": 0.5964979317345047,
+      "with_kg": 0.604555193243941,
+      "diff": 0.008057261509436309
+    }
+  }
+}

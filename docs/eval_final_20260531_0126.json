@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-05-31T01:26:22.527213",
+  "runs": 3,
+  "sample_size": 50,
+  "generation_llm": "mimo-v2.5",
+  "eval_llm": "mimo-v2.5",
+  "results": {
+    "answer_relevancy": {
+      "baseline_mean": 0.58674937084208,
+      "baseline_std": 0.02003384177220899,
+      "agent_mean": 0.6340105942116127,
+      "agent_std": 0.006588211539879307,
+      "diff": 0.047261223369532646,
+      "diff_pct": 8.054754843913196
+    },
+    "faithfulness": {
+      "baseline_mean": 0.7017534202367494,
+      "baseline_std": 0.006159395081537316,
+      "agent_mean": 0.6791439182013956,
+      "agent_std": 0.019213825493982515,
+      "diff": -0.022609502035353723,
+      "diff_pct": -3.221858473839143
+    }
+  },
+  "raw_baseline": [
+    {
+      "answer_relevancy": 0.6116152967238591,
+      "faithfulness": 0.6942598564681952
+    },
+    {
+      "answer_relevancy": 0.5625564537447211,
+      "faithfulness": 0.7016541524345744
+    },
+    {
+      "answer_relevancy": 0.5860763620576602,
+      "faithfulness": 0.7093462518074786
+    }
+  ],
+  "raw_agent": [
+    {
+      "answer_relevancy": 0.6301636827715533,
+      "faithfulness": 0.7055197955239434
+    },
+    {
+      "answer_relevancy": 0.6285850533184607,
+      "faithfulness": 0.6716120786171583
+    },
+    {
+      "answer_relevancy": 0.6432830465448238,
+      "faithfulness": 0.6602998804630853
+    }
+  ]
+}
